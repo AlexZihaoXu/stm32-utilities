@@ -9,6 +9,11 @@ Professional tools and calculators for STM32 embedded development.
   - Multiple resolution options and naming conventions
   - Header-only or .h/.c file generation
 
+- **UART Baud Rate Calculator**: Compute USART BRR values for STM32
+  - System clock and APB prescaler to UART clock
+  - 16x and 8x oversampling; common baud rate presets
+  - Actual baud rate and error %; HAL and register-level code snippets
+
 ## Technologies Used
 
 - [Vite](https://vitejs.dev/guide/)
