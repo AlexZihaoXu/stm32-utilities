@@ -48,6 +48,31 @@ export default function IndexPage() {
               </Card>
             </Link>
 
+            <Link href="/uart-baud-calculator" className="w-full">
+              <Card className="border-2 border-default-100 hover:border-primary transition-colors cursor-pointer w-full">
+                <CardHeader className="flex gap-3">
+                  <div className="flex flex-col flex-1">
+                    <p className="text-2xl font-bold">UART Baud Rate Calculator</p>
+                    <p className="text-small text-default-500">
+                      USART BRR and baud rate with code snippets
+                    </p>
+                  </div>
+                </CardHeader>
+                <CardBody>
+                  <div className="space-y-4">
+                    <p className="text-default-700">
+                      Compute USART BRR values from system clock and desired baud rate. Get actual baud, error %, and HAL or register-level code.
+                    </p>
+                    <ul className="list-disc list-inside text-default-600 space-y-1 ml-4">
+                      <li>16x and 8x oversampling</li>
+                      <li>APB prescaler and common baud presets</li>
+                      <li>HAL init and direct BRR register snippets</li>
+                    </ul>
+                  </div>
+                </CardBody>
+              </Card>
+            </Link>
+
             <Card className="border-2 border-default-100 opacity-60">
               <CardHeader className="flex gap-3">
                 <div className="flex flex-col flex-1">
